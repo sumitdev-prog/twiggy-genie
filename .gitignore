@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+node_modules/
+**/node_modules/
+/data/*.json
+*.backup
+*.bak
+*.log
+dist/
+**/dist/
+
+# Private runtime data and backup files
+server*.backup*
+*.backup*
+*.before-*
+*.bak
+/data/
+/server-backup.js
+/test-gemini.js
+

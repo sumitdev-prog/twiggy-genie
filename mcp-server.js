@@ -7,8 +7,8 @@ const {
 const { z } = require("zod");
 const crypto = require("crypto");
 
-const PORT = 3001;
-const API_URL = "http://localhost:3000";
+const PORT = process.env.PORT || 3001;
+const API_URL = process.env.API_URL || "http://localhost:3000";
 
 const app = express();
 app.use(express.json());

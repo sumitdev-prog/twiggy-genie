@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:3000";
+const API = "https://twiggy-genie-cjki.onrender.com";
 const restaurantImages = [
   "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800",
   "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800",
